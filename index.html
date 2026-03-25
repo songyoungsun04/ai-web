@@ -3,132 +3,124 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="서비스 소개용 반응형 웹사이트 기본 템플릿"
-    />
-    <title>Orbit Studio | Web Starter</title>
+    <meta name="description" content="프리미엄 블로그 템플릿" />
+    <title>Orbit Blog</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Space+Grotesk:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="bg-orb orb-a" aria-hidden="true"></div>
-    <div class="bg-orb orb-b" aria-hidden="true"></div>
-
+    <div class="progress-container">
+      <div class="progress-bar" id="myBar"></div>
+    </div>
+    
     <header class="site-header">
       <a class="brand" href="#top">
-        <span class="brand-mark">●</span>
-        Orbit Studio
+        <span class="brand-mark">✧</span>
+        Orbit
       </a>
-
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="#latest">Latest</a>
+        <a href="#about">About</a>
+        <button class="theme-toggle" aria-label="테마 변경">🌗</button>
+      </nav>
       <button class="menu-toggle" aria-expanded="false" aria-label="메뉴 열기">
         <span></span>
         <span></span>
       </button>
-
-      <nav class="site-nav" aria-label="주요 메뉴">
-        <a href="#features">기능</a>
-        <a href="#about">소개</a>
-        <a href="#contact">문의</a>
-        <a class="button subtle" href="#">로그인</a>
-      </nav>
     </header>
 
     <main id="top">
       <section class="hero reveal">
-        <p class="eyebrow">Modern Website Starter</p>
-        <h1>
-          아이디어를
-          <span>빠르게 공개</span>
-          하는 웹사이트 기본 틀
-        </h1>
-        <p class="hero-copy">
-          소개, 기능, 문의 섹션이 포함된 시작 템플릿입니다. 이 구조 위에
-          콘텐츠만 얹으면 바로 서비스 페이지를 운영할 수 있습니다.
-        </p>
-        <div class="hero-actions">
-          <a class="button" href="#contact">시작하기</a>
-          <a class="button subtle" href="#features">둘러보기</a>
+        <div class="hero-content">
+          <span class="badge">Design & Tech</span>
+          <h1>디자인과 기술이 만나는 <span>새로운 세계</span></h1>
+          <p class="hero-copy">세상을 바꾸는 아이디어, 개발 이야기, 그리고 영감을 주는 디자인 트렌드를 공유합니다.</p>
         </div>
       </section>
 
-      <section id="features" class="section reveal">
+      <section id="latest" class="section reveal">
         <div class="section-head">
-          <p class="eyebrow">Features</p>
-          <h2>기본 골격에 꼭 필요한 구성</h2>
+          <h2>최신 글</h2>
+          <p>가장 최근에 올라온 이야기들을 확인해보세요.</p>
         </div>
+        
+        <div class="blog-grid">
+          <article class="blog-card">
+            <div class="card-image bg-gradient-1"></div>
+            <div class="card-content">
+              <span class="tag">Development</span>
+              <h3>프론트엔드 성능 최적화의 모든 것</h3>
+              <p>웹사이트 로딩 속도를 0.1초라도 줄이기 위해 알아야 할 렌더링 최적화 기법들.</p>
+              <div class="card-meta">
+                <span>2026. 03. 25</span>
+                <span class="read-more">Read More →</span>
+              </div>
+            </div>
+          </article>
+          
+          <article class="blog-card">
+            <div class="card-image bg-gradient-2"></div>
+            <div class="card-content">
+              <span class="tag">Design</span>
+              <h3>UI/UX 디자이너를 위한 타이포그래피 가이드</h3>
+              <p>가독성을 높이고 브랜드의 개성을 살리는 웹 폰트 선택과 활용 방법.</p>
+              <div class="card-meta">
+                <span>2026. 03. 20</span>
+                <span class="read-more">Read More →</span>
+              </div>
+            </div>
+          </article>
 
-        <div class="card-grid">
-          <article class="card">
-            <h3>반응형 레이아웃</h3>
-            <p>모바일부터 데스크톱까지 자연스럽게 맞춰집니다.</p>
+          <article class="blog-card">
+            <div class="card-image bg-gradient-3"></div>
+            <div class="card-content">
+              <span class="tag">Insight</span>
+              <h3>AI 시대에 개발자가 살아남는 법</h3>
+              <p>인공지능 도구들을 활용하여 생산성을 극대화하는 실전 노하우.</p>
+              <div class="card-meta">
+                <span>2026. 03. 15</span>
+                <span class="read-more">Read More →</span>
+              </div>
+            </div>
           </article>
-          <article class="card">
-            <h3>섹션형 구조</h3>
-            <p>히어로, 기능, 소개, 문의 섹션을 기본으로 제공합니다.</p>
-          </article>
-          <article class="card">
-            <h3>부드러운 인터랙션</h3>
-            <p>스크롤 등장 애니메이션과 모바일 메뉴를 포함했습니다.</p>
+          
+          <article class="blog-card">
+            <div class="card-image bg-gradient-4"></div>
+            <div class="card-content">
+              <span class="tag">Career</span>
+              <h3>스타트업 3년차, 내가 배운 것들</h3>
+              <p>빠르게 성장하는 조직에서 일하며 겪었던 시행착오와 깨달음 공유.</p>
+              <div class="card-meta">
+                <span>2026. 03. 10</span>
+                <span class="read-more">Read More →</span>
+              </div>
+            </div>
           </article>
         </div>
       </section>
-
-      <section id="about" class="section split reveal">
-        <div>
-          <p class="eyebrow">About</p>
-          <h2>브랜드 스토리를 넣기 좋은 영역</h2>
-          <p>
-            텍스트 길이가 조금 길어져도 읽기 편하도록 폭을 제어했습니다.
-            필요하다면 이미지나 통계 컴포넌트를 쉽게 추가할 수 있습니다.
-          </p>
+      
+      <section id="about" class="newsletter reveal">
+        <div class="newsletter-content">
+          <h2>새로운 글을 가장 먼저 받아보세요</h2>
+          <p>한 달에 한 번, 영감을 주는 아티클을 보내드립니다.</p>
+          <form class="subscribe-form" action="#" onsubmit="event.preventDefault(); alert('구독 감사합니다!');">
+            <input type="email" placeholder="이메일 주소 입력" required />
+            <button type="submit">구독하기</button>
+          </form>
         </div>
-        <div class="highlight-panel">
-          <p>빠른 커스터마이징 포인트</p>
-          <ul>
-            <li>색상 변수만 바꿔도 전체 톤 변경</li>
-            <li>카드 섹션 복제만으로 콘텐츠 확장</li>
-            <li>문의 폼은 백엔드 연결만 추가하면 사용 가능</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="contact" class="section reveal">
-        <div class="section-head">
-          <p class="eyebrow">Contact</p>
-          <h2>문의 폼</h2>
-        </div>
-
-        <form class="contact-form" action="#" method="post">
-          <label>
-            이름
-            <input type="text" name="name" placeholder="홍길동" required />
-          </label>
-          <label>
-            이메일
-            <input type="email" name="email" placeholder="you@example.com" required />
-          </label>
-          <label>
-            내용
-            <textarea
-              name="message"
-              rows="5"
-              placeholder="프로젝트에 대해 알려주세요"
-              required
-            ></textarea>
-          </label>
-          <button class="button" type="submit">메시지 보내기</button>
-        </form>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <p>© 2026 Orbit Studio. All rights reserved.</p>
+    <footer class="site-footer reveal">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span class="brand-mark">✧</span>
+          <span>Orbit Blog</span>
+        </div>
+        <p>© 2026 Orbit Studio. Crafted with passion.</p>
+      </div>
     </footer>
 
     <script src="script.js"></script>
